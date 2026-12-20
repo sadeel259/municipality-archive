@@ -1,0 +1,119 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  font-family: 'Cairo', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #f3f4f6;
+  color: #1e293b;
+  direction: rtl;
+}
+
+header {
+  background-color: #b45309;
+  color: #ffffff;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.header-logo img {
+  height: 64px;
+  width: auto;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 4px;
+}
+
+.header-center-titles {
+  text-align: center;
+  line-height: 1.45;
+}
+
+.title-country {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.title-municipality {
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.title-system {
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.logout-container {
+  display: flex;
+  justify-content: flex-start;
+  padding: 12px 24px 0;
+  border-top: 3px solid #2563eb;
+}
+
+.btn-logout {
+  background-color: #ffffff;
+  color: #b45309;
+  border: 1px solid #d97706;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.main-wrapper {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 20px;
+}
+
+.dashboard-card {
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.dashboard-title {
+  margin: 0 0 22px;
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #b45309;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+}
+
+.menu-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 22px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #ffffff;
+  background-color: #b45309;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.menu-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.menu-btn .icon {
+  font-size: 1.7rem;
+}
